@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESTUDIO NORTE REFORMER | Pilates Reformer en Santa María la Ribera</title>
+  <meta name="description" content="Tienda online y aplicación web interactiva de clases y paquetes de Pilates Reformer de 50 minutos en Santa María la Ribera, Ciudad de México." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="ESTUDIO NORTE REFORMER Inicio">
+        <span class="brand-mark" aria-hidden="true">EN</span>
+        <span class="brand-text">ESTUDIO NORTE REFORMER</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#paquetes" class="nav-link">Clases y paquetes</a>
+        <a href="#como-reservar" class="nav-link">Cómo reservar</a>
+        <a href="#recomendador" class="nav-link">Encuentra tu clase</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="open-cart-btn" aria-label="Abrir carrito de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-label">Carrito</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. INICIO (HERO + BIENVENIDA + BENEFICIOS) -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-media">
+        <img
+          src="https://images.pexels.com/photos/18499500/pexels-photo-18499500/free-photo-of-a-modern-fitness-studio.png?auto=compress&cs=tinysrgb&w=1400"
+          alt="Estudio boutique de Pilates Reformer con máquinas y luz natural"
+          class="hero-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="eyebrow">Santa María la Ribera, Ciudad de México</span>
+        <h1>Encuentra tu equilibrio en movimiento</h1>
+        <p class="hero-description">
+          Descubre una nueva forma de entrenar con nuestras clases de Pilates Reformer de 50 minutos
+        </p>
+        <div class="hero-actions">
+          <a href="#paquetes" class="btn btn-primary">Conoce nuestros paquetes</a>
+          <a href="#recomendador" class="btn btn-secondary-light">Encuentra tu clase</a>
+        </div>
+        <div class="hero-stats" aria-label="Datos del estudio">
+          <div class="stat-pill"><strong>6</strong> máquinas Reformer</div>
+          <div class="stat-pill"><strong>50 min</strong> por sesión</div>
+          <div class="stat-pill"><strong>10</strong> bloques semanales</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIENVENIDA Y BENEFICIOS -->
+    <section class="welcome-section section-padding">
+      <div class="container">
+        <div class="welcome-grid">
+          <div class="welcome-copy">
+            <span class="section-tag">Bienvenida</span>
+            <h2>Movimiento consciente en grupos reducidos</h2>
+            <p class="lead-text">
+              Somos un espacio dedicado al movimiento y al bienestar mediante sesiones de Pilates Reformer. Nuestro objetivo es ofrecer una experiencia de entrenamiento guiada y adaptada a diferentes niveles de experiencia
+            </p>
+            <div class="benefits-list">
+              <article class="benefit-item">
+                <h3>Control y fuerza profunda</h3>
+                <p>El sistema de resortes del Reformer permite trabajar musculatura estabilizadora con resistencia progresiva y bajo impacto articular.</p>
+              </article>
+              <article class="benefit-item">
+                <h3>Postura y movilidad</h3>
+                <p>Cada sesión de 50 minutos combina alineación, respiración y elongación para liberar tensión y mejorar tu rango de movimiento.</p>
+              </article>
+              <article class="benefit-item">
+                <h3>Atención cercana</h3>
+                <p>Con únicamente 6 máquinas Reformer por bloque, recibes acompañamiento técnico constante acorde a tu ritmo.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="welcome-gallery">
+            <figure class="gallery-card gallery-main">
+              <img
+                src="https://images.pexels.com/photos/25596895/pexels-photo-25596895/free-photo-of-white-room-with-pilates-towers.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Sala luminosa con máquinas de Pilates Reformer y torres"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="gallery-card gallery-accent">
+              <img
+                src="https://images.pexels.com/photos/25599839/pexels-photo-25599839.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                alt="Alumna realizando ejercicio de Pilates Reformer con control"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIENDA Y CATÁLOGO -->
+    <section id="paquetes" class="catalog-section section-padding bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tienda en línea</span>
+          <h2>Clases y paquetes de Pilates Reformer</h2>
+          <p>Elige el formato que mejor se adapte a tu frecuencia de entrenamiento. Los precios y vigencias mostrados son propuestas académicas de demostración.</p>
+        </div>
+
+        <div class="products-grid" id="products-grid">
+          <!-- Renderizado dinámico desde app.js -->
+        </div>
+
+        <div class="academic-notice">
+          <strong>Nota sobre paquetes:</strong> Los precios y vigencias son propuestas académicas. Comprar un paquete no genera automáticamente una reserva confirmada; después de tu compra podrás solicitar tu horario sujeto a disponibilidad.
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. APP WEB: RECOMENDADOR DE CLASES -->
+    <section id="recomendador" class="recommender-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Aplicación interactiva</span>
+          <h2>Encuentra la clase ideal para ti</h2>
+          <p>Responde tres preguntas rápidas o prueba nuestros perfiles de ejemplo para recibir una recomendación personalizada de paquete y horarios.</p>
+        </div>
+
+        <div class="profile-presets" role="group" aria-label="Perfiles de prueba rápidos">
+          <span class="presets-label">Probar perfil rápido:</span>
+          <button type="button" class="btn btn-outline-sm" id="preset-beginner">Perfil principiante</button>
+          <button type="button" class="btn btn-outline-sm" id="preset-experienced">Perfil experimentado</button>
+        </div>
+
+        <div class="recommender-layout">
+          <form class="recommender-form card-surface" id="recommender-form">
+            <fieldset class="question-group">
+              <legend>1. ¿Cuál es tu experiencia?</legend>
+              <div class="options-row">
+                <label class="choice-pill">
+                  <input type="radio" name="experience" value="principiante" checked />
+                  <span>Principiante</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="experience" value="intermedia" />
+                  <span>Experiencia intermedia</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="experience" value="frecuente" />
+                  <span>Experiencia frecuente</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="question-group">
+              <legend>2. ¿Cuántas veces deseas entrenar por semana?</legend>
+              <div class="options-row">
+                <label class="choice-pill">
+                  <input type="radio" name="frequency" value="1" checked />
+                  <span>Una vez</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="frequency" value="2" />
+                  <span>Dos veces</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="frequency" value="3" />
+                  <span>Tres veces</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="question-group">
+              <legend>3. ¿Qué horario prefieres?</legend>
+              <div class="options-row">
+                <label class="choice-pill">
+                  <input type="radio" name="schedule" value="manana" checked />
+                  <span>Mañana</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="schedule" value="tarde" />
+                  <span>Tarde</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="schedule" value="noche" />
+                  <span>Noche</span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+
+          <aside class="recommender-result card-surface" id="recommender-result" aria-live="polite">
+            <!-- Resultado dinámico desde app.js -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. HORARIOS Y SOLICITUDES DE RESERVA -->
+    <section id="horarios" class="schedules-section section-padding bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Disponibilidad semanal</span>
+          <h2>Horarios y solicitudes de reserva</h2>
+          <p>Selecciona uno de los 10 bloques semanales de 50 minutos para enviar una solicitud de horario. Recuerda que la compra de un paquete no equivale a una reservación confirmada.</p>
+        </div>
+
+        <div class="capacity-metrics" aria-label="Capacidad del estudio">
+          <div class="metric-card">
+            <span class="metric-value">6</span>
+            <span class="metric-label">Máquinas Reformer</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">10</span>
+            <span class="metric-label">Bloques semanales</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">50 min</span>
+            <span class="metric-label">Duración por bloque</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">4</span>
+            <span class="metric-label">Lugares comprometidos / bloque</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">2</span>
+            <span class="metric-label">Lugares p/ nuevos clientes / bloque</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">20</span>
+            <span class="metric-label">Lugares semanales nuevos clientes</span>
+          </div>
+        </div>
+
+        <div class="schedule-filters" role="group" aria-label="Filtrar horarios por turno">
+          <button type="button" class="filter-btn active" data-filter="todos">Todos los bloques (10)</button>
+          <button type="button" class="filter-btn" data-filter="manana">Mañana</button>
+          <button type="button" class="filter-btn" data-filter="tarde">Tarde</button>
+          <button type="button" class="filter-btn" data-filter="noche">Noche</button>
+        </div>
+
+        <div class="schedules-layout">
+          <div class="schedules-grid" id="schedules-grid">
+            <!-- 10 bloques dinámicos desde app.js -->
+          </div>
+
+          <aside class="booking-panel card-surface" id="booking-panel">
+            <h3>Solicitud de horario</h3>
+            <p class="panel-hint">Selecciona un bloque de la lista para solicitar lugar o anotarte en lista de espera si el bloque está completo.</p>
+            <div id="booking-panel-body">
+              <div class="empty-selection">
+                <p>Aún no has seleccionado un bloque de horario.</p>
+              </div>
+            </div>
+
+            <div class="session-requests" id="session-requests-wrapper" hidden>
+              <h4>Solicitudes registradas en esta sesión</h4>
+              <ul class="requests-list" id="requests-list"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CÓMO RESERVAR -->
+    <section id="como-reservar" class="how-to-section section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Proceso paso a paso</span>
+          <h2>Cómo reservar tu sesión</h2>
+          <p>Nuestro flujo combina la compra de paquetes con una validación manual de horarios para cuidar el cupo de cada máquina Reformer.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Elige el paquete que deseas</h3>
+            <p>Explora nuestra tienda o usa el recomendador para elegir entre Clase de prueba, Paquete inicial o Paquete mensual.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Realiza tu compra</h3>
+            <p>Completa el carrito y el checkout de demostración con tarjeta o efectivo en OXXO mediante Pago Nube.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Solicita tu horario preferido</h3>
+            <p>En la sección de horarios, elige alguno de los 10 bloques semanales disponibles y envía tu solicitud.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">04</span>
+            <h3>El estudio revisa la disponibilidad</h3>
+            <p>El equipo verifica los lugares disponibles entre las 6 máquinas Reformer del bloque elegido.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">05</span>
+            <h3>Recibes la confirmación</h3>
+            <p>Tu solicitud pasa de “Pendiente de confirmación” a confirmada una vez validado tu lugar.</p>
+          </li>
+        </ol>
+
+        <div class="important-banner" role="note">
+          <span class="banner-badge">Aviso importante</span>
+          <p>La compra de un paquete no garantiza automáticamente un horario. Todas las sesiones están sujetas a disponibilidad y confirmación del estudio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. NOSOTROS -->
+    <section id="nosotros" class="about-section section-padding bg-beige">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-images">
+            <img
+              src="https://images.pexels.com/photos/25599832/pexels-photo-25599832.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Detalle de máquinas Pilates Reformer en Estudio Norte Reformer"
+              class="about-img-primary"
+              loading="lazy"
+            />
+            <img
+              src="https://images.pexels.com/photos/6111606/pexels-photo-6111606.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Sesión guiada de Pilates Reformer en estudio boutique"
+              class="about-img-secondary"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-copy">
+            <span class="section-tag">Sobre el estudio</span>
+            <h2>ESTUDIO NORTE REFORMER</h2>
+            <p class="lead-text">
+              En Estudio Norte Reformer creemos que el movimiento es una parte fundamental del bienestar. Ofrecemos sesiones de Pilates Reformer de 50 minutos en un espacio pensado para entrenar, mejorar la movilidad y desarrollar una rutina de actividad física.
+            </p>
+            <p>
+              Ubicados en el corazón de Santa María la Ribera, Ciudad de México, diseñamos cada clase para que puedas concentrarte en tu técnica en un ambiente tranquilo, cálido y libre de distracciones.
+            </p>
+            <div class="about-highlights">
+              <div>
+                <strong>6 máquinas</strong>
+                <span>Capacidad boutique por bloque</span>
+              </div>
+              <div>
+                <strong>50 minutos</strong>
+                <span>Sesiones estructuradas y guiadas</span>
+              </div>
+              <div>
+                <strong>Todos los niveles</strong>
+                <span>Adaptaciones progresivas en cada clase</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. PREGUNTAS FRECUENTES -->
+    <section id="faq" class="faq-section section-padding">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="section-tag">Dudas comunes</span>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Cuánto dura cada clase?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Cada sesión de Pilates Reformer tiene una duración de 50 minutos, incluyendo calentamiento inicial, bloque principal en máquina y estiramiento final.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Necesito experiencia?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>No es necesaria experiencia previa. Nuestros grupos de máximo 6 máquinas permiten adaptar la resistencia de los resortes y guiar cada ejercicio según tu nivel.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Qué ropa debo llevar?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Te recomendamos ropa deportiva cómoda que permita libertad de movimiento y calcetines antiderrapantes obligatorios por higiene y seguridad sobre el carro del Reformer.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Puedo cambiar mi horario?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Sí, puedes solicitar un cambio o cancelación con al menos 12 horas de anticipación respecto a tu bloque, sujeto a disponibilidad en otro horario de la semana.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Qué pasa si un horario está lleno?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Cuando un bloque alcanza sus lugares disponibles aparece marcado como Completo. En ese caso puedes elegir otro horario disponible o anotarte en la lista de espera del bloque deseado.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Dónde se encuentra el estudio?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>El estudio se encuentra ubicado en Santa María la Ribera, Ciudad de México. Al ser un proyecto de demostración académica no se publica una dirección exacta.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>¿Cómo funciona la compra de paquetes?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Agregas el paquete de tu interés al carrito, completas el checkout de demostración y posteriormente solicitas tu horario preferido en el calendario semanal para confirmación del estudio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. POLÍTICAS -->
+    <section id="politicas" class="policies-section section-padding bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Lineamientos del estudio</span>
+          <h2>Políticas y aviso de privacidad</h2>
+        </div>
+
+        <div class="policies-grid">
+          <article class="policy-card">
+            <h3>Cambios y cancelaciones</h3>
+            <p>Solicitar cambios o cancelaciones con al menos 12 horas de anticipación. Sujetos a disponibilidad.</p>
+          </article>
+          <article class="policy-card">
+            <h3>Inasistencias</h3>
+            <p>Las ausencias sin aviso pueden consumir una sesión.</p>
+          </article>
+          <article class="policy-card">
+            <h3>Devoluciones</h3>
+            <p>Las solicitudes se revisan conforme a las condiciones aplicables.</p>
+          </article>
+          <article class="policy-card">
+            <h3>Privacidad</h3>
+            <p>Esta es una demostración académica que no almacena información personal en servidores.</p>
+          </article>
+          <article class="policy-card">
+            <h3>Atención</h3>
+            <p>Mediante formulario de contacto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. CONTACTO -->
+    <section id="contacto" class="contact-section section-padding">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag">Contacto</span>
+            <h2>Escríbenos</h2>
+            <p>¿Tienes dudas sobre paquetes, niveles o disponibilidad de horarios? Envíanos un mensaje mediante el formulario de demostración.</p>
+
+            <div class="location-box">
+              <h3>Ubicación general</h3>
+              <p>Santa María la Ribera, Ciudad de México</p>
+              <span class="location-note">Proyecto de demostración académica: no utiliza integraciones externas ni almacena datos en servidores.</span>
+            </div>
+          </div>
+
+          <form class="contact-form card-surface" id="contact-form">
+            <div class="form-field">
+              <label for="contact-name">Nombre</label>
+              <input type="text" id="contact-name" name="name" placeholder="Tu nombre completo" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Correo</label>
+              <input type="email" id="contact-email" name="email" placeholder="nombre@ejemplo.com" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-subject">Asunto</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Consulta sobre paquetes o horarios" required />
+            </div>
+            <div class="form-field">
+              <label for="contact-message">Mensaje</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+            <div class="form-feedback" id="contact-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand-logo footer-logo">
+          <span class="brand-mark" aria-hidden="true">EN</span>
+          <span class="brand-text">ESTUDIO NORTE REFORMER</span>
+        </a>
+        <p class="footer-desc">Espacio boutique de Pilates Reformer en Santa María la Ribera, Ciudad de México.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <a href="#inicio">Inicio</a>
+        <a href="#paquetes">Clases y paquetes</a>
+        <a href="#como-reservar">Cómo reservar</a>
+        <a href="#recomendador">Encuentra tu clase</a>
+        <a href="#nosotros">Nosotros</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Información</h4>
+        <a href="#horarios">Horarios y reservas</a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#politicas">Políticas</a>
+        <a href="#politicas">Aviso de privacidad</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Estudio Norte Reformer | Proyecto de demostración académica</p>
+    </div>
+  </footer>
+
+  <!-- 5. PANEL LATERAL DEL CARRITO -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Tu carrito</h2>
+      <button type="button" class="icon-close" id="close-cart-btn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cart-items-container">
+      <!-- Items dinámicos desde app.js -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0 MXN</span>
+        </div>
+        <div class="total-row total-final">
+          <span>Total</span>
+          <span id="cart-total">$0 MXN</span>
+        </div>
+      </div>
+      <p class="drawer-note">Recuerda: comprar un paquete no equivale a tener una reserva confirmada.</p>
+      <button type="button" class="btn btn-primary btn-full" id="proceed-checkout-btn" disabled>Continuar al checkout</button>
+    </div>
+  </aside>
+
+  <!-- 6. MODAL DE CHECKOUT Y PAGO SIMULADO -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="checkout-title">Checkout de demostración</h2>
+        <button type="button" class="icon-close" id="close-checkout-btn" aria-label="Cerrar checkout">&times;</button>
+      </div>
+
+      <div class="modal-body" id="checkout-body">
+        <!-- Contenido dinámico de pasos o confirmación desde app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIÓN -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
