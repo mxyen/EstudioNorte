@@ -5,7 +5,7 @@
     {
       id: "clase-prueba",
       name: "Clase de prueba",
-      price: 220,
+      price: 115,
       sessionsText: "1 sesión",
       duration: "50 minutos",
       validity: "Vigencia propuesta: 7 días",
@@ -20,7 +20,7 @@
     {
       id: "paquete-inicial",
       name: "Paquete inicial",
-      price: 780,
+      price: 460,
       sessionsText: "4 sesiones",
       duration: "50 minutos por sesión",
       validity: "Vigencia propuesta: 30 días",
@@ -35,7 +35,7 @@
     {
       id: "paquete-mensual",
       name: "Paquete mensual",
-      price: 1500,
+      price: 920,
       sessionsText: "8 sesiones",
       duration: "50 minutos por sesión",
       validity: "Vigencia propuesta: 45 días",
@@ -640,9 +640,9 @@
         <div class="form-field">
           <label for="req-package">Paquete asociado</label>
           <select id="req-package">
-            <option value="Clase de prueba ($220 MXN)">Clase de prueba ($220 MXN)</option>
-            <option value="Paquete inicial ($780 MXN)">Paquete inicial ($780 MXN)</option>
-            <option value="Paquete mensual ($1,500 MXN)">Paquete mensual ($1,500 MXN)</option>
+            <option value="Clase de prueba ($115 MXN)">Clase de prueba ($115 MXN)</option>
+            <option value="Paquete inicial ($460 MXN)">Paquete inicial ($460 MXN)</option>
+            <option value="Paquete mensual ($920 MXN)">Paquete mensual ($920 MXN)</option>
           </select>
         </div>
         <button type="submit" class="btn btn-primary btn-full">Enviar solicitud de horario</button>
